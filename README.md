@@ -12,6 +12,30 @@ Graduando no **1º ano de Engenharia de Software**, focado em aprender os fundam
 
 ---
 
+### Meus projetos (por nome)
+
+**Vinheria Agnello** (site de vinhos, trabalho acadêmico FIAP)
+- [Vinheria_Agnello](https://github.com/Tiagos0uzadv/Vinheria_Agnello): site institucional (Check-Point 02, HTML/CSS)
+- [vinharia-agnello](https://github.com/Tiagos0uzadv/vinharia-agnello): primeira versão do e-commerce
+- [checkpoint03-flexbox](https://github.com/Tiagos0uzadv/checkpoint03-flexbox): Check-Point 03, Flexbox e transformações CSS
+- [vinheria-agnello-checkpoint02](https://github.com/CauaMouraDev/vinheria-agnello-checkpoint02): Check-Point 02, JavaScript (repo do grupo)
+
+**ChuvAlerta** (Global Solution 2026.2, CitizenTech, FIAP)
+- [GS---Web](https://github.com/chuvalerta-fiap/GS---Web): entrega de Web Development (repo do grupo)
+- [GS---Front-End](https://github.com/CauaMouraDev/GS---Front-End): entrega de Front-end Design (repo do grupo)
+
+**Faroa** (SaaS para afiliados)
+- [afiliapro](https://github.com/Tiagos0uzadv/afiliapro): código e relatórios por fase (nome antigo: AfiliaPro)
+
+**Pokédex**
+- [Pokedex_](https://github.com/Tiagos0uzadv/Pokedex_): Pokédex em JavaScript
+
+**Primeiros estudos**
+- [1-pojeto_webdev](https://github.com/Tiagos0uzadv/1-pojeto_webdev): primeiro projeto de Web Dev
+- [Perfil-Bio](https://github.com/Tiagos0uzadv/Perfil-Bio): perfil/bio
+
+---
+
 ### Tecnologias & Ferramentas:
 
 - **Linguagens & Tecnologias:** Python, HTML5, CSS3
