@@ -4,6 +4,10 @@ Graduando no **1º ano de Engenharia de Software**, focado em aprender os fundam
 
 ---
 
+🌐 **Portfólio:** https://tiagos0uzadv.github.io/Perfil-Bio/
+
+---
+
 ### O que estou estudando no momento:
 
 - 🐍 **Python:** Conceitos básicos, lógica e primeiros scripts.
